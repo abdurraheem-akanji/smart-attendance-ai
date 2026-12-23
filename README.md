@@ -6,7 +6,7 @@ Built with **React + Vite**, **Supabase** (Auth + Postgres), and **MediaPipe Tas
 
 ## Live app
 
-- **Production URL:** `https://your-project.vercel.app` — replace this with your Vercel URL after the first deploy (see [Deploy to Vercel](#deploy-to-vercel)).
+- **Production URL:** <https://smart-attendance-ai-three.vercel.app>
 - The app must be served over **HTTPS** (or `http://localhost` for local development) for camera access to work.
 
 ## What it does
